@@ -1,0 +1,6 @@
+perform create repository with name and enrollment no and store your files
+-
+
+2. perform nchanges and commited project with branches 
+
+option - perform clone repository and store your files with copy 
